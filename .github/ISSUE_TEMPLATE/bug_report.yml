@@ -1,0 +1,74 @@
+name: Bug report
+description: Report a reproducible problem with SpacePeek
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve SpacePeek. GitHub issues are public. Do not include private file names, personal paths, account names, or other sensitive information.
+
+  - type: input
+    id: spacepeek-version
+    attributes:
+      label: SpacePeek version
+      placeholder: "For example: 1.2"
+    validations:
+      required: true
+
+  - type: input
+    id: macos-version
+    attributes:
+      label: macOS version
+      placeholder: "For example: macOS 15.5"
+    validations:
+      required: true
+
+  - type: input
+    id: mac-model
+    attributes:
+      label: Mac model
+      placeholder: "For example: M4 MacBook Air"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Describe the smallest sequence of steps that consistently causes the problem.
+      placeholder: |
+        1. Select a folder in Finder
+        2. Press the Space bar
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Add a privacy-safe screenshot or other details if helpful.
+
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I have removed private file names, personal paths, account names, and other sensitive information.
+          required: true

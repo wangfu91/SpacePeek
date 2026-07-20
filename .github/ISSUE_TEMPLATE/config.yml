@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private support
+    url: https://spacepeek.space/#support
+    about: Email us when your question requires private or sensitive information.
+  - name: SpacePeek website
+    url: https://spacepeek.space/
+    about: Visit the official website for product information and downloads.
