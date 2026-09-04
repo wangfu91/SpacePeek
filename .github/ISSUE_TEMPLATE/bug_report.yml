@@ -13,9 +13,28 @@ body:
     id: spacepeek-version
     attributes:
       label: SpacePeek version
-      placeholder: "For example: 1.2"
+      placeholder: "For example: 2.1"
     validations:
       required: true
+
+  - type: dropdown
+    id: affected-area
+    attributes:
+      label: Affected area
+      options:
+        - Folder Preview
+        - Archive Preview
+        - SpacePeek app (onboarding, settings, or purchase)
+        - Not sure
+    validations:
+      required: true
+
+  - type: input
+    id: item-type
+    attributes:
+      label: Item or archive type
+      description: Give only the general type. Do not include a private file name or path.
+      placeholder: "For example: folder, ZIP, TAR, gzip, or bzip2"
 
   - type: input
     id: macos-version
@@ -39,7 +58,7 @@ body:
       label: Steps to reproduce
       description: Describe the smallest sequence of steps that consistently causes the problem.
       placeholder: |
-        1. Select a folder in Finder
+        1. Select a folder or supported archive in Finder
         2. Press the Space bar
         3. ...
     validations:

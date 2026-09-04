@@ -1,77 +1,72 @@
 <div align="center">
   <img src="assets/app-icon.png" width="112" height="112" alt="SpacePeek 应用图标">
   <h1>SpacePeek</h1>
-  <p><strong>在 Finder 中按下空格，即刻查看文件夹大小和空间占用。</strong></p>
+  <p><strong>无需离开访达，即可浏览文件夹与压缩包。</strong></p>
   <p><a href="README.md">English</a> · 中文</p>
   <p>
     <a href="https://apps.apple.com/cn/app/spacepeek/id6777129953">从 Mac App Store 下载</a>
     ·
     <a href="https://spacepeek.space/">官方网站</a>
     ·
-    <a href="https://www.youtube.com/watch?v=7_IRzRMXvhI">观看视频</a>
+    <a href="https://github.com/wangfu91/SpacePeek/issues/new/choose">支持与反馈</a>
   </p>
 </div>
 
-![SpacePeek 在 Finder Quick Look 中显示文件夹大小和空间分布](assets/spacepeek-overview.webp)
+![SpacePeek 2.1 在访达快速查看中显示文件夹大小、最大项目和空间分布](assets/overview-poster-v2.1.webp)
 
-SpacePeek 是一款 macOS Finder Quick Look 扩展。选中文件夹并按下空格，即可查看文件夹总大小、文件与子文件夹数量、最大项目和空间占用分布，无需打开单独的磁盘分析工具。
+SpacePeek 2.1 为文件夹和受支持的压缩包提供隐私安全、只读的访达快速查看体验。在访达中选中项目并按下空格键，即可了解其中的内容、按名称搜索、切换列表或网格视图，并查看受支持的文件，无需打开单独的磁盘分析或压缩包应用。
 
-## 为什么选择 SpacePeek
+## 更新内容
 
-- **直接在 Finder 中查看。** 沿用熟悉的 Quick Look 操作，无需切换到其他应用。
-- **清晰了解空间占用。** 找出最大的文件和子文件夹，快速看懂空间去了哪里。
-- **没有后台索引。** SpacePeek 仅在你主动使用 Quick Look 时扫描。
-- **隐私优先。** 所有文件夹分析均在 Mac 本机完成，不上传数据，也不跟踪用户。
-- **只读运行。** SpacePeek 只报告扫描结果，不会修改或删除文件。
-- **原生界面，高性能核心。** 采用 SwiftUI 与高性能 Rust 扫描核心构建。
+[查看 SpacePeek 更新日志](https://spacepeek.space/changelog)
 
-## 面向大型文件夹
+## 你可以做什么
 
-在一次真实使用中，SpacePeek 用 4.72 秒完成了超过 160 万个项目的扫描。
+- **快速了解文件夹。** 在扫描过程中逐步查看总大小、项目数量、最大内容和空间分类。
+- **无需离开访达即可搜索。** 按名称查找文件与文件夹，或按名称和内部路径搜索压缩包项目。
+- **使用列表或网格浏览。** 在文件夹、压缩包和搜索结果中使用一致的访达风格浏览界面。
+- **查看受支持的内容。** 预览图片、PDF、文本、源代码、属性列表、文档、音频和视频。
+- **预览受支持的压缩包。** 浏览 ZIP、TAR、gzip 和 bzip2 内容，不会将压缩包解压到源文件夹中。
+- **保护隐私。** SpacePeek 仅在你打开快速查看时扫描；没有后台索引、上传、分析统计或清理操作。
 
-![SpacePeek 在 4.72 秒内扫描 160 万个项目](assets/large-folder-scan.webp)
+## 看看 SpacePeek 的实际效果
 
-> 截图来自 M4 MacBook Air 上运行的 SpacePeek v1.2，其中的目录名称已做匿名化处理。这是真实使用结果，并非标准化基准测试；实际扫描速度会受到硬件、存储、权限、缓存状态和文件夹结构影响。
+按名称搜索每个子文件夹，在不解压到源文件夹的情况下预览受支持的压缩包，并为媒体较多的文件夹切换到网格视图。
 
-## 观看实际演示
+[![SpacePeek 2.1 在访达快速查看中按文件名搜索所有子文件夹](assets/search-poster-v2.1.webp)](assets/search-poster-v2.1.webp)
 
-[![在 YouTube 观看 SpacePeek 演示](https://img.youtube.com/vi/7_IRzRMXvhI/maxresdefault.jpg)](https://www.youtube.com/watch?v=7_IRzRMXvhI)
-
-▶ **[在 YouTube 观看 SpacePeek 演示](https://www.youtube.com/watch?v=7_IRzRMXvhI)**
-
-## 面向真实文件夹
-
-| 浏览文件夹内容 | 了解开发项目 |
+| 预览受支持的压缩包 | 使用网格直观浏览 |
 | --- | --- |
-| ![SpacePeek 按大小排列文件的内容视图](assets/contents-light.webp) | ![SpacePeek 开发项目概览](assets/developer-overview.webp) |
-
-无论是检查“下载”文件夹、分析项目目录、调查空间占用，还是在移动或删除文件前了解陌生文件夹，SpacePeek 都能提供直观的信息。
+| [![SpacePeek 在不解压的情况下浏览 ZIP 压缩包](assets/archive-preview.webp)](assets/archive-preview.webp) | [![SpacePeek 以访达风格网格显示媒体文件夹](assets/grid-view.webp)](assets/grid-view.webp) |
 
 ## 免费版与 Pro
 
-SpacePeek 可免费下载，免费版支持查看文件夹首层。SpacePeek Pro 采用可选的一次性购买，可解锁在 Quick Look 中无限层级深入浏览文件夹。
+SpacePeek 可免费下载。文件夹与压缩包的浏览、搜索和预览均可免费使用。SpacePeek Pro 为可选的一次性购买，可解锁深层导航、从搜索结果中在访达显示项目，以及复制一个明确选中的、最大 100 MiB 的压缩包文件。支持家人共享，无需订阅。
 
 ## 系统要求
 
 - macOS 14.0 或更高版本
+- 可在 **系统设置 → 通用 → 登录项与扩展 → 快速查看** 中分别启用文件夹预览与压缩包预览
 - 通过 Mac App Store 提供
 
 ## 隐私
 
-SpacePeek 仅在你打开 Quick Look 时在本机扫描文件夹。它不会收集、传输或存储个人数据，也不包含第三方分析或崩溃报告服务。
+SpacePeek 仅在你打开快速查看时在本机处理文件夹与压缩包信息。它不会收集、传输或存储个人数据，也不包含第三方分析或崩溃报告服务；它不会修改、删除源文件，也不会将内容解压到源文件夹中。
 
 阅读完整的 **[SpacePeek 隐私政策](https://spacepeek.space/privacy)**。
 
 ## 关于这个仓库
 
-这个仓库用于公开维护 SpacePeek 的产品文档、截图和支持信息。SpacePeek 是通过 Mac App Store 分发的专有软件，应用源代码在私有仓库中维护。
+这个仓库用于公开维护 SpacePeek 的产品文档、当前截图和用户反馈。SpacePeek 是通过 Mac App Store 分发的专有软件，应用源代码在私有仓库中维护。
 
-## 支持
+## 支持与反馈
 
-- Issues：[报告问题或提出功能建议](https://github.com/wangfu91/SpacePeek/issues)
+- Issues：[报告问题或提出功能建议](https://github.com/wangfu91/SpacePeek/issues/new/choose)
 - 支持指南：[SUPPORT.md](SUPPORT.md)
 - 网站：[spacepeek.space](https://spacepeek.space/)
 - 邮箱：[support@spacepeek.space](mailto:support@spacepeek.space)
 - Mac App Store：[下载 SpacePeek](https://apps.apple.com/cn/app/spacepeek/id6777129953)
+
+GitHub Issue 是公开的。请勿包含私人文件名、个人文件夹路径、账户名称、许可信息或其他敏感数据。
 
 © 2026 SpacePeek. All rights reserved.

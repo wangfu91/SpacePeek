@@ -7,7 +7,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for sharing an idea. Please focus on the workflow or problem you want SpacePeek to improve.
+        Thanks for sharing an idea. Please focus on the workflow or problem you want SpacePeek to improve. GitHub issues are public, so do not include private file names, paths, archive contents, or other sensitive information.
 
   - type: textarea
     id: problem
