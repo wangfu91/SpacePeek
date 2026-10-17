@@ -8,15 +8,19 @@
     ·
     <a href="https://spacepeek.space/">官方网站</a>
     ·
-    <a href="https://github.com/wangfu91/SpacePeek/issues/new/choose">支持与反馈</a>
+    <a href="https://github.com/spacepeekapp/SpacePeek-feedback/issues/new/choose">支持与反馈</a>
   </p>
 </div>
 
-![SpacePeek 2.1 在访达快速查看中显示文件夹大小、最大项目和空间分布](assets/overview-poster-v2.1.webp)
+![SpacePeek 2.3 在访达快速查看中预览文件夹内的文件](assets/posters/v2.3/en-US/01-folder-preview-en-US.webp)
 
-SpacePeek 2.1 为文件夹和受支持的压缩包提供隐私安全、只读的访达快速查看体验。在访达中选中项目并按下空格键，即可了解其中的内容、按名称搜索、切换列表或网格视图，并查看受支持的文件，无需打开单独的磁盘分析或压缩包应用。
+SpacePeek 2.3 为文件夹和受支持的压缩包提供隐私安全、只读的访达快速查看体验。在访达中选中项目并按下空格键，即可了解其中的内容、按名称搜索、切换列表或网格视图，并查看受支持的文件，无需打开单独的磁盘分析或压缩包应用。
 
-## 更新内容
+## v2.3 更新内容
+
+- **新增 7z 和 RAR 支持。** 在访达快速查看中浏览压缩包并预览受支持的项目，同时继续支持 ZIP、TAR、gzip/bzip2 压缩的 TAR、gzip 和 bzip2。
+- **焕新的应用体验。** 更新应用图标，优化引导、设置及 Pro 导航。
+- **浏览体验改进。** 改善压缩包处理、文件夹搜索范围与网格布局。
 
 [查看 SpacePeek 更新日志](https://spacepeek.space/changelog)
 
@@ -25,23 +29,33 @@ SpacePeek 2.1 为文件夹和受支持的压缩包提供隐私安全、只读的
 - **快速了解文件夹。** 在扫描过程中逐步查看总大小、项目数量、最大内容和空间分类。
 - **无需离开访达即可搜索。** 按名称查找文件与文件夹，或按名称和内部路径搜索压缩包项目。
 - **使用列表或网格浏览。** 在文件夹、压缩包和搜索结果中使用一致的访达风格浏览界面。
-- **查看受支持的内容。** 预览图片、PDF、文本、源代码、属性列表、文档、音频和视频。
-- **预览受支持的压缩包。** 浏览 ZIP、TAR、gzip 和 bzip2 内容，不会将压缩包解压到源文件夹中。
+- **预览文件夹与压缩包中的文件。** 阅读格式化 Markdown 和语法高亮代码，查看受支持的图片、PDF、文本、属性列表、文档、音频和视频。SpacePeek 提供文件夹与压缩包快速查看扩展，这些文件预览位于扩展内部。
+- **预览受支持的压缩包。** 浏览 ZIP、TAR、gzip/bzip2 压缩的 TAR、gzip、bzip2、7z 和 RAR，无需将整个压缩包解压到源文件夹中。不受支持的项目或格式相关的资源限制可能导致无法预览。
 - **保护隐私。** SpacePeek 仅在你打开快速查看时扫描；没有后台索引、上传、分析统计或清理操作。
 
 ## 看看 SpacePeek 的实际效果
 
-按名称搜索每个子文件夹，在不解压到源文件夹的情况下预览受支持的压缩包，并为媒体较多的文件夹切换到网格视图。
+以下为 v2.3 英文版 App Store 海报，点击图片可查看原图。
 
-[![SpacePeek 2.1 在访达快速查看中按文件名搜索所有子文件夹](assets/search-poster-v2.1.webp)](assets/search-poster-v2.1.webp)
-
-| 预览受支持的压缩包 | 使用网格直观浏览 |
+| 浏览文件夹中的文件 | 预览压缩包内容 |
 | --- | --- |
-| [![SpacePeek 在不解压的情况下浏览 ZIP 压缩包](assets/archive-preview.webp)](assets/archive-preview.webp) | [![SpacePeek 以访达风格网格显示媒体文件夹](assets/grid-view.webp)](assets/grid-view.webp) |
+| [![浏览文件夹中的文件](assets/posters/v2.3/en-US/01-folder-preview-en-US.webp)](assets/posters/v2.3/en-US/01-folder-preview-en-US.webp) | [![预览压缩包内容](assets/posters/v2.3/en-US/02-archive-preview-en-US.webp)](assets/posters/v2.3/en-US/02-archive-preview-en-US.webp) |
+
+| 阅读文件夹与压缩包中的 Markdown | 预览文件夹与压缩包中的代码 |
+| --- | --- |
+| [![阅读文件夹与压缩包中的 Markdown](assets/posters/v2.3/en-US/03-markdown-preview-en-US.webp)](assets/posters/v2.3/en-US/03-markdown-preview-en-US.webp) | [![预览文件夹与压缩包中的代码](assets/posters/v2.3/en-US/06-code-preview-en-US.webp)](assets/posters/v2.3/en-US/06-code-preview-en-US.webp) |
+
+| 免费搜索 · Pro 可在访达中显示 | 了解文件夹空间占用 |
+| --- | --- |
+| [![免费搜索 · Pro 可在访达中显示](assets/posters/v2.3/en-US/04-search-preview-en-US.webp)](assets/posters/v2.3/en-US/04-search-preview-en-US.webp) | [![了解文件夹空间占用](assets/posters/v2.3/en-US/05-overview-preview-en-US.webp)](assets/posters/v2.3/en-US/05-overview-preview-en-US.webp) |
+
+| 使用访达预览栏 | 复制压缩包中的文件（Pro） |
+| --- | --- |
+| [![使用访达预览栏](assets/posters/v2.3/en-US/07-finder-preview-en-US.webp)](assets/posters/v2.3/en-US/07-finder-preview-en-US.webp) | [![复制压缩包中的文件（Pro）](assets/posters/v2.3/en-US/08-archive-copy-en-US.webp)](assets/posters/v2.3/en-US/08-archive-copy-en-US.webp) |
 
 ## 免费版与 Pro
 
-SpacePeek 可免费下载。文件夹与压缩包的浏览、搜索和预览均可免费使用。SpacePeek Pro 为可选的一次性购买，可解锁深层导航、从搜索结果中在访达显示项目，以及复制一个明确选中的、最大 100 MiB 的压缩包文件。支持家人共享，无需订阅。
+SpacePeek 可免费下载。浏览选中的文件夹或压缩包及其第一层子目录、搜索、受支持的文件预览和复制压缩包内部路径均可免费使用。SpacePeek Pro 为可选的一次性购买，可解锁深层导航、在访达中显示文件夹内的项目，以及复制单个选中的、最大 100 MiB 的压缩包文件并粘贴到访达，无需解压整个压缩包。支持家人共享，无需订阅。
 
 ## 系统要求
 
@@ -61,7 +75,7 @@ SpacePeek 仅在你打开快速查看时在本机处理文件夹与压缩包信�
 
 ## 支持与反馈
 
-- Issues：[报告问题或提出功能建议](https://github.com/wangfu91/SpacePeek/issues/new/choose)
+- Issues：[报告问题或提出功能建议](https://github.com/spacepeekapp/SpacePeek-feedback/issues/new/choose)
 - 支持指南：[SUPPORT.md](SUPPORT.md)
 - 网站：[spacepeek.space](https://spacepeek.space/)
 - 邮箱：[support@spacepeek.space](mailto:support@spacepeek.space)
