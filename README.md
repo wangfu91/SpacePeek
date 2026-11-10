@@ -12,15 +12,17 @@
   </p>
 </div>
 
-![SpacePeek 2.3 previews files inside folders in Finder Quick Look](assets/posters/v2.3/en-US/01-folder-preview-en-US.webp)
+![SpacePeek previews files inside folders in Finder Quick Look](assets/posters/v2.3/en-US/01-folder-preview-en-US.webp)
 
-SpacePeek 2.3 is a private, read-only Finder Quick Look experience for folders and supported archives. Select an item in Finder and press the Space bar to understand its contents, search by name, switch between List and Grid, and inspect supported files without opening a separate disk utility or archive app.
+SpacePeek 2.4 is a private, read-only Finder Quick Look experience for folders and supported archives. Select an item in Finder and press the Space bar to understand its contents, search by name, switch between List and Grid, and inspect supported files without opening a separate disk utility or archive app.
 
-## What’s new in v2.3
+## What’s new in v2.4
 
-- **7z and RAR support.** Browse and preview supported archive entries directly in Finder Quick Look, alongside ZIP, TAR, gzip-compressed TAR, bzip2-compressed TAR, gzip, and bzip2.
-- **A refreshed app experience.** Updated app icon and clearer onboarding, Settings, and Pro navigation.
-- **Browsing refinements.** More reliable archive handling, Folder search scoping, and Grid layout.
+Released November 2, 2026.
+
+- **Search with shorter CJK queries.** Find Chinese, Japanese, and Korean filenames with queries as short as two characters.
+- **Keep your reading position.** Preserve your place when opening search or switching layouts.
+- **Clearer archive browsing.** Improved folder ordering, file-size details, and preview explanations.
 
 [View the SpacePeek changelog](https://spacepeek.space/changelog)
 
@@ -35,7 +37,7 @@ SpacePeek 2.3 is a private, read-only Finder Quick Look experience for folders a
 
 ## See SpacePeek in action
 
-The v2.3 English App Store posters show the main workflows. Click any image to view it at full size.
+The English App Store posters show the main workflows. Click any image to view it at full size.
 
 | Browse files inside folders | Preview archive contents |
 | --- | --- |
@@ -59,7 +61,8 @@ SpacePeek is free to download. Browsing the selected folder or archive and its f
 
 ## Requirements
 
-- macOS 14.0 or later
+- macOS 15.4 or later
+- Runs natively on Apple silicon and also supports Intel Macs
 - Folder Preview and Archive Preview can be enabled independently under **System Settings → General → Login Items & Extensions → Quick Look**
 - Available from the Mac App Store
 
